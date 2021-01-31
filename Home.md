@@ -11,4 +11,4 @@ GUIS (General Universal Item System) is flexible performance-friendly and super-
 ~~GUIS_Attributes - feature-rich effect system for your items~~
 
 # Wiki:
-[1.Basic Usage](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
+### 1.[Basic Usage](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
