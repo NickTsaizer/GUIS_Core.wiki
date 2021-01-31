@@ -16,9 +16,9 @@ GUIS (General Universal Item System) is flexible performance-friendly and super-
 
 # Wiki:
 <div>
-1. [Basic Usage](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
-2. [Subsystem](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
-   2.1. [Item Creation & Garbage](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
-   2.2. [Item Pipeline](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
+1. <a href="https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage">Basic Usage</a><br/>
+2. <a href="https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage">Subsystem</a><br/>
+   2.1. <a style="margin-left: 10px;" href="https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage">Item Creation</a><br/>
+   2.2. <a href="https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage">Subsystem</a><br/>
 3. [Inventories](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
 </div>
