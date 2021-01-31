@@ -1,3 +1,9 @@
+<style>
+.row {
+  
+}
+</style>
+
 GUIS (General Universal Item System) is flexible performance-friendly and super-universal item and inventory system for your singleplayer game.
 
 ### GUIS Family:
@@ -21,4 +27,3 @@ GUIS (General Universal Item System) is flexible performance-friendly and super-
 2.2. [Item Pipeline](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
 3. [Inventories](https://github.com/NickTsaizer/GUIS_Core/wiki/1.-Basic-Usage)
 
-<div >aaaa</div>
